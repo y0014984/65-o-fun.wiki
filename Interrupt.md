@@ -1,0 +1,1 @@
+Hardware interrupt with keyscan every 1_000_000/60 cycles (60 times a second if cpu runs at 1 MHz)
