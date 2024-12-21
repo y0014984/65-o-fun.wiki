@@ -9,7 +9,7 @@ Register $020B Background Color
 | --- |
 | RRGGBBAA |
 
-Per color channel you can have 4 color values 0, 1, 2, 3 which is equivalent to 0/85/170/255 or $00/$55/$AA/$FF
+Per color channel you can have 4 color values 0/1/2/3 which is equivalent to 0/85/170/255 or $00/$55/$AA/$FF
 
 # Color Palette
 
