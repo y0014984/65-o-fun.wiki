@@ -10,5 +10,5 @@
 | $0207 | Keyscan F1, F2, F3, F4, F5, F6, F7, F8 |
 | $0208 | Keyscan F9, F10, Semicolon, Quote, BracketLeft, BracketRight, Backquote, IntlBackslash |
 | $0209 | Keyscan PageUp, PageDown, Home, End, Insert, Delete, Print, XXX |
-| $0210 | Foreground Color |
-| $0211 | Background Color |
+| $020A | Foreground Color |
+| $020B | Background Color |
