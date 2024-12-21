@@ -14,12 +14,13 @@
 | $020B | Background Color |
 | $020C | Datetime - Year first 2 digits e.g. "20" of "2024" |
 | $020D | Datetime - Year last 2 digits e.g. "24" of "2024" |
-| $020E | Datetime - Month 1-12 |
-| $020F | Datetime - Day 1-31 |
-| $0210 | Datetime - Hours 0-23 |
-| $0211 | Datetime - Minutes 0-59 |
-| $0212 | Datetime - Seconds 0-59 |
-| $0213 | Milliseconds since computer turned on |
+| $020E | Datetime - Weekday 0-6 starting at Sunday |
+| $020F | Datetime - Month 0-11 starting at January |
+| $0210 | Datetime - Day 1-31 |
+| $0211 | Datetime - Hours 0-23 |
+| $0212 | Datetime - Minutes 0-59 |
+| $0213 | Datetime - Seconds 0-59 |
 | $0214 | Milliseconds since computer turned on |
 | $0215 | Milliseconds since computer turned on |
 | $0216 | Milliseconds since computer turned on |
+| $0217 | Milliseconds since computer turned on |
