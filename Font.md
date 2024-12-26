@@ -1,0 +1,1 @@
+All ASCII characters (uppercase and lowercase) $20-$7E
