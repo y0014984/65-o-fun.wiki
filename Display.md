@@ -1,17 +1,18 @@
 Resolution and Tile Mode should be changeable later via registers
 
-# Resolution
+# Screen Modes
 
-Current Resolution 320x240 (scale factor 2 in browser)
-
-# Tile Mode
-
-Current Tile Mode 8x8 tiles for text output which is 40x30 tiles @ current resolution
+| Resolution | Tile size | Tile map | Memory Region | Annotation | implemented |
+| --- | --- | --- | --- | --- | --- |
+| 320x240 | 2x2 | 160x120 | $0400-??? | | no |
+| 320x240 | 4x4 | 80x60 | $0400-??? | | no |
+| 320x240 | 8x8 | 40x30 | $0400-$08CF | Default; used for Terminal | yes |
+| 320x240 | 16x16 | 20x15 | $0400-??? | | no |
+| 640x480 | 4x4 | 160x120 | $0400-??? |  | no |
+| 640x480 | 8x8 | 80x60 | $0400-??? |  | no |
+| 640x480 | 16x16 | 40x30 | $0400-$08CF |  | no |
+| 640x480 | 32x32 | 20x15 | $0400-??? |  | no |
 
 # Screen Memory
 
-Screen memory starts at $0400 (will be changed later). Character at $0400 is the upper left corner
-
-# Font
-
-All ASCII characters (uppercase and lowercase) $20-$7E
+Screen memory always starts at $0400. If in Text Mode then the character in the upper left corner is at $0400. 1 Byte represents one tile.
