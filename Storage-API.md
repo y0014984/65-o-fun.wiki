@@ -51,8 +51,9 @@ Example output of 'ls' command:
 ## Restrictions
 
 - max command buffer length 32
+- max R/W buffer length 256
 - max file size 64 KB
-- max filename length 24 (Extensions not necessary)
+- max filename length 24 (Extensions not necessary) [necessary restriction? We could store longer names and ls could just show first part of name]
 - max path length 256 - 3 (dir structure could be deeper but can't accessed directly)
 
 ## Storage Commands
@@ -69,27 +70,14 @@ Example output of 'ls' command:
 | "CRD(Name/Path)" | createDirectory [NAME/PATH] | 1 byte index in R/W buffer |
 | "RMF(Name/Path)" | removeFile [NAME/PATH] | boolean in result value |
 | "RMD(Name/Path)" | removeDirectory [NAME/PATH] | boolean in result value |
+| "RFS(Name)" | readFileContentFromStart [NAME] | X bytes content in R/W buffer |
+| "RFC(Name)" | continueReadFile [NAME] | X bytes content in R/W buffer |
+| "RFO(Offset,Name)" | readFileContentAtOffset [OFFSET,NAME] | X bytes content in R/W buffer |
 
-readFileContentFromStart [INDEX]	--> "RFS(Index)"
-	- stores first X bytes in buffer
-	- returns number of bytes written to buffer
-	- if return value = 0 then file is empty or does not exist
-	- if return value < X then the complete file was written to buffer
-	- if return value > X then use continueReadFile to read more content
-	- stores a pointer with pos = X internally
+## Reading File Content
 
-continueReadFile [INDEX]			--> "RFC(Index)"
-	- stores next X bytes in buffer
-	- returns number of bytes written to buffer
-	- if return value = 0 then file is empty
-	- if return value < X then the complete file was written to buffer
-	- if return value > X then use continueReadFile to read more content
-	- stores a pointer with pos = pos + X internally
-
-readFileContentAtOffset [Index, Offset]	"RFO(Index)(Offset)"
-	- stores X bytes in buffer
-	- returns number of bytes written to buffer
-	- if return value = 0 then end of file reached or beyond or does not exist
-	- if return value < X then the complete rest of file was written to buffer
-	- if return value > X then use continueReadFile to read more content
-	- stores a pointer with pos = X internally
+- returns number of bytes written to R/W buffer as return value
+- if return value = $00 then file is empty/does not exist/end of file reached
+- if return value < R/W buffer length then the complete file was written to R/W buffer
+- if return value = $FF then use continueReadFile to read more content
+- stores a pointer to current pos internally
