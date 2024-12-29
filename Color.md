@@ -6,12 +6,12 @@
 - 64-16
 - ...
 
-# Color Mode 64FB (Default)
+## Color Mode 64FB (Default)
 
 - Register $020A Foreground Color
 - Register $020B Background Color
 
-## Color Format
+# Color Format
 
 64 RGB-based Colors, 2 Bits for each RGB Channel (4x4x4 = 64 Colors) and 2 Bits for Alpha.
 
