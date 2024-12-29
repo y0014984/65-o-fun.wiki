@@ -1,3 +1,11 @@
+# Color Modes
+
+- 64FB or 64-2 means 2 colors per tile. (1 Bit per pixel, defining the color: foreground or background). Each color is from a 64 colors palette.
+- 64-4 means 4 colors per tile. (2 Bits per pixel, defining 1 of possible 4 colors.) Each color is from a 64 colors palette.
+- 64-8
+- 64-16
+- ...
+
 # Color Mode 64FB (Default)
 
 - Register $020A Foreground Color
