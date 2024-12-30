@@ -73,6 +73,10 @@ Example output of 'ls' command:
 | "RFS(Name)" | readFileContentFromStart [NAME] | X bytes content in R/W buffer |
 | "RFC(Name)" | continueReadFile [NAME] | X bytes content in R/W buffer |
 | "RFO(Offset,Name)" | readFileContentAtOffset [OFFSET,NAME] | X bytes content in R/W buffer |
+|| existsFile ||
+|| existsDirectory ||
+|| isFile ||
+|| isDirectory ||
 
 ## Reading File Content
 
