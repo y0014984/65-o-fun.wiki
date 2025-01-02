@@ -76,7 +76,7 @@ Example output of 'ls' command:
 | "RFS(Name)" | readFileContentFromStart [NAME] | X bytes content in R/W buffer |
 | "RFC(Name)" | continueReadFile [NAME] | X bytes content in R/W buffer |
 | "RFO(Offset,Name)" | readFileContentAtOffset [OFFSET,NAME] | X bytes content in R/W buffer |
-| "EXF(Name)" | existsFilesystemObject | boolean in result value |
+| "EFO(Name)" | existsFilesystemObject | boolean in result value |
 | "ISF(Name)" | isFile | boolean in result value |
 | "ISD(Name)" | isDirectory | boolean in result value |
 
