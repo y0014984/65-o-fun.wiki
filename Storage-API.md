@@ -70,13 +70,15 @@ Example output of 'ls' command:
 | "CRD(Name/Path)" | createDirectory [NAME/PATH] | 1 byte index in R/W buffer |
 | "RMF(Name/Path)" | removeFile [NAME/PATH] | boolean in result value |
 | "RMD(Name/Path)" | removeDirectory [NAME/PATH] | boolean in result value |
+| "SFS(Name)" | saveFileContentFromStart [NAME] | X bytes content in R/W buffer |
+| "SFC(Name)" | continueSaveFile [NAME] | X bytes content in R/W buffer |
+| "SFO(Offset,Name)" | saveFileContentAtOffset [OFFSET,NAME] | X bytes content in R/W buffer |
 | "RFS(Name)" | readFileContentFromStart [NAME] | X bytes content in R/W buffer |
 | "RFC(Name)" | continueReadFile [NAME] | X bytes content in R/W buffer |
 | "RFO(Offset,Name)" | readFileContentAtOffset [OFFSET,NAME] | X bytes content in R/W buffer |
-|| existsFile ||
-|| existsDirectory ||
-|| isFile ||
-|| isDirectory ||
+| "EXF(Name)" | existsFilesystemObject | boolean in result value |
+| "ISF(Name)" | isFile | boolean in result value |
+| "ISD(Name)" | isDirectory | boolean in result value |
 
 ## Reading File Content
 
