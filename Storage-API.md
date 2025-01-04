@@ -82,6 +82,5 @@ Example output of 'ls' command:
 
 - stores read pointer internally
 - status byte:
-  - $00 pointer is at start of file
-  - $80 pointer is neither at start nor at end of file (somewhere in between)
-  - $FF pointer is at end of file
+  - $00 not finished reading file
+  - $FF finished reading file
