@@ -72,17 +72,16 @@ Example output of 'ls' command:
 | "RMD(Name/Path)" | removeDirectory [NAME/PATH] | boolean in result value |
 | "SFC(Length,Name)" | saveFileContent [LENGTH, NAME] | 1 byte length and X bytes content in R/W buffer |
 | "AFC(Length,Name)" | appendFileContent [LENGTH, NAME] | 1 byte length and X bytes content in R/W buffer |
-| "RFS(Name)" | readFileContentFromStart [NAME] | X bytes content in R/W buffer |
-| "RFC(Name)" | continueReadFile [NAME] | X bytes content in R/W buffer |
+| "RFC(Name)" | readFileContent [NAME] | 1 byte read status, 1 byte current length and X bytes content in R/W buffer |
 | "RFO(Offset,Name)" | readFileContentAtOffset [OFFSET,NAME] | X bytes content in R/W buffer |
 | "EFO(Name)" | existsFilesystemObject | boolean in result value |
 | "ISF(Name)" | isFile | boolean in result value |
 | "ISD(Name)" | isDirectory | boolean in result value |
 
-## Reading File Content
+### readFileContent
 
-- returns number of bytes written to R/W buffer as return value
-- if return value = $00 then file is empty/does not exist/end of file reached
-- if return value < R/W buffer length then the complete file was written to R/W buffer
-- if return value = $FF then use continueReadFile to read more content
-- stores a pointer to current pos internally
+- stores read pointer internally
+- status byte:
+  - $00 pointer is at start of file
+  - $80 pointer is neither at start nor at end of file (somewhere in between)
+  - $FF pointer is at end of file
