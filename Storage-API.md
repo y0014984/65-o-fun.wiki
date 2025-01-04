@@ -73,10 +73,13 @@ Example output of 'ls' command:
 | "SFC(Length,Name)" | saveFileContent [LENGTH, NAME] | 1 byte length and X bytes content in R/W buffer |
 | "AFC(Length,Name)" | appendFileContent [LENGTH, NAME] | 1 byte length and X bytes content in R/W buffer |
 | "RFC(Name)" | readFileContent [NAME] | 1 byte read status, 1 byte current length and X bytes content in R/W buffer |
-| "RFO(Offset,Name)" | readFileContentAtOffset [OFFSET,NAME] | X bytes content in R/W buffer |
+| "*RFO(Offset,Name)" | readFileContentAtOffset [OFFSET,NAME] | X bytes content in R/W buffer |
+| "*RFP(Name)" | resetFilePointer [NAME] | boolean in result value |
 | "EFO(Name)" | existsFilesystemObject | boolean in result value |
 | "ISF(Name)" | isFile | boolean in result value |
 | "ISD(Name)" | isDirectory | boolean in result value |
+
+* not implemented yet
 
 ### readFileContent
 
