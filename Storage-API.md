@@ -85,5 +85,6 @@ Example output of 'ls' command:
 
 - stores read pointer internally
 - status byte:
-  - $00 not finished reading file
+  - $00 error
+  - $80 not finished reading file
   - $FF finished reading file
