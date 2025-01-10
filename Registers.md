@@ -26,3 +26,4 @@
 | $021D | Storage | Return value |
 | $021E | Storage | Last error type |
 | $021F | Storage | Command Flow |
+| $0220 | Graphics | Frame Counter (alternating 0-60 @ 60 FPS) |
