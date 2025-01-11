@@ -27,3 +27,6 @@
 | $021E | Storage | Last error type |
 | $021F | Storage | Command Flow |
 | $0220 | Graphics | Frame Counter (alternating 0-60 @ 60 FPS) |
+| $0221 | Random | Min Random Value: Default 0; Min 0; Max 255 |
+| $0222 | Random | Max Random Value: Default 255; Min 0; Max 255 |
+| $0223 | Random | Random Value between Min (inclusive) and Max (inclusive) |
