@@ -80,6 +80,7 @@ Example output of 'ls' command:
 | "ISF(Name)" | isFile | boolean in result value |
 | "ISD(Name)" | isDirectory | boolean in result value |
 | "ISP(Name)" | isProgram | boolean in result value |
+| "GLA(Name)" | getLoadAddress | boolean in result value and 2 bytes load address in R/W buffer |
 
 * not implemented yet
 
