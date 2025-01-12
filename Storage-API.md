@@ -21,6 +21,7 @@
 | %11100001 | $E1 | "Directory not empty" |
 | %10110001 | $B1 | "Not a file" |
 | %10011001 | $99 | "Unknown command" |
+| %10001101 | $8D | "Not a program" |
 
 ## Command Flow
 
@@ -78,6 +79,7 @@ Example output of 'ls' command:
 | "EFO(Name)" | existsFilesystemObject | boolean in result value |
 | "ISF(Name)" | isFile | boolean in result value |
 | "ISD(Name)" | isDirectory | boolean in result value |
+| "ISP(Name)" | isProgram | boolean in result value |
 
 * not implemented yet
 
