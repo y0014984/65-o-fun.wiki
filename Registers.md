@@ -30,3 +30,5 @@
 | $0221 | Random | Min Random Value: Default 0; Min 0; Max 255 |
 | $0222 | Random | Max Random Value: Default 255; Min 0; Max 255 |
 | $0223 | Random | Random Value between Min (inclusive) and Max (inclusive) |
+| $???? | Graphics | Color Mode 3 Bits? Invisible/1/2/4/8/16/32/64 Colors |
+| $????-$???? | Graphics | Address  of Color Table |
