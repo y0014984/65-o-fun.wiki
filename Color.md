@@ -1,26 +1,22 @@
 # Color Modes
 
-- 64FB or 64-2 means 2 colors per tile. (1 Bit per pixel, defining the color: foreground or background). Each color is from a 64 colors palette.
-- 64-4 means 4 colors per tile. (2 Bits per pixel, defining 1 of possible 4 colors.) Each color is from a 64 colors palette.
-- 64-8
-- 64-16
-- ...
+In register $0227 is stored which color mode should be used. The 3 lowest bits define the color mode.
 
-## Color Mode 64FB (Default)
+| Value | Amount of Colors |
+| --- | --- |
+| 0 = XXXXX000 | 0 Colors (Inivisible Display) --> not implemented |
+| 1 = XXXXX001 | 1 Color (Background is Transparent) --> not implemented |
+| 2 = XXXXX010 | 2 Colors (Foreground and Background Color, used in BIOS) Default Mode |
+| 3 = XXXXX011 | 4 Colors |
+| 4 = XXXXX100 | 8 Colors |
+| 5 = XXXXX101 | 16 Colors |
+| 6 = XXXXX110 | 32 Colors |
+| 7 = XXXXX111 | 64 Colors |
 
-- Register $020A Foreground Color
-- Register $020B Background Color
+# Color Table
 
-# Color Format
+In register $0228-$0229 the start address of the currently used color table is stored. The color table is cusomizeable.
 
-64 RGB-based Colors, 2 Bits for each RGB Channel (4x4x4 = 64 Colors) and 2 Bits for Alpha.
+## Color Format
 
-| Register |
-| --- |
-| RRGGBBAA |
-
-Per color channel you can have 4 color values 0/1/2/3 which is equivalent to 0/85/170/255 or $00/$55/$AA/$FF
-
-## Color Palette
-
-![65-o-fun-color-palette](https://github.com/user-attachments/assets/027da127-4f34-403a-b595-c661b68e9ede)
+For every color in the color table 4 Bytes are used: 1 byte each for Red, Green and Blue and also 1 Byte as Alpha
