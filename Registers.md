@@ -10,8 +10,8 @@
 | $0207 | Keyscan | F1, F2, F3, F4, F5, F6, F7, F8 |
 | $0208 | Keyscan | F9, F10, Semicolon, Quote, BracketLeft, BracketRight, Backquote, IntlBackslash |
 | $0209 | Keyscan | PageUp, PageDown, Home, End, Insert, Delete, Print, XXX |
-| $020A | Graphics | Foreground Color |
-| $020B | Graphics | Background Color |
+| $020A | ~~Graphics~~ | ~~Foreground Color~~ |
+| $020B | ~~Graphics~~ | ~~Background Color~~ |
 | $020C-$020D | Datetime | Year  |
 | $020E | Datetime | Weekday 0-6 starting at Sunday (low Nibble) Month 0-11 starting at January (high Nibble) |
 | $020F | Datetime | Day 1-31 |
