@@ -32,5 +32,5 @@
 | $0223 | Random | Random Value between Min (inclusive) and Max (inclusive) |
 | $0224 | Sound | 2 Bits Waveform / 6 Bits Duration * 10 in ms |
 | $0225-$0226 | Sound | Frequency |
-| $???? | Graphics | Color Mode 3 Bits? Invisible/1/2/4/8/16/32/64 Colors |
-| $????-$???? | Graphics | Address  of Color Table |
+| $0227 | Graphics | Color Mode 3 Bits? Invisible/1/2/4/8/16/32/64 Colors |
+| $0228-$0229 | Graphics | Address  of Color Table |
