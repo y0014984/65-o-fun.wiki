@@ -32,5 +32,9 @@
 | $0223 | Random | Random Value between Min (inclusive) and Max (inclusive) |
 | $0224 | Sound | 2 Bits Waveform / 6 Bits Duration * 10 in ms |
 | $0225-$0226 | Sound | Frequency |
-| $0227 | Graphics | Color Mode 3 Bits? Invisible/1/2/4/8/16/32/64 Colors |
-| $0228-$0229 | Graphics | Address  of Color Table |
+| $0227 | Graphics | Color Mode 3 Bits? 0(Invisible)/1/2/4/8/16/32/64 Colors |
+| $0228-$0229 | Graphics | Address of Color Table |
+| $022A | Graphics | Tile Mode 3 Bits? 0x0(Invisible)/1x1/2x2/4x4/8x8/16x16/32x32/64x64 Pixels and 1 Bit Tile Oritentation: left->right or top->bottom |
+| $022B | Graphics | Tile Map Width |
+| $022C | Graphics | Tile Map Height |
+| $022D-$022E | Graphics | Address of Tile Map |
