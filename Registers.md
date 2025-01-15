@@ -39,3 +39,4 @@
 | $022C | Graphics | Tile Map Height |
 | $022D-$022E | Graphics | Address of Tile Map |
 | $022F-$0230 | Graphics | Address of Tile Set (Font with Codepage 437 by default) |
+| $0231 | Graphics | Tile Set Length |
