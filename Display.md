@@ -19,3 +19,7 @@ A tilemap defines which tile should be display where on the screen. The tilemap 
 # Tileset
 
 A tileset defines all the possible tiles used in the tilemap. The tileset start in memory is defined in Register $022F (Word). The length of the tileset (how many entries) is stored in Register $0231 and is therefore limited to a maximum of 256 entries.
+
+# Tile Updates
+
+A tile is redrawn on the screen if it's entry in the tilemap changes. It keeps it's color even if the active color table is changed. You need to trigger a complete screen redraw if you want the changes of a palette switch should have an effect on all tiles.
