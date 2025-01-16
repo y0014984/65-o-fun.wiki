@@ -1,20 +1,21 @@
-Resolution and Tile Mode should be changeable later via registers
+# Tile Mode
+The display is tile based. In the lower 3 bits of register $022A you can change the tile mode.
 
-# Screen Modes
+| value | tile mode |
+| --- | --- |
+| 0 | 1x1 pixels |
+| 1 | 2x2 pixels |
+| 2 | 4x4 pixels |
+| 3 | 8x8 pixels |
+| 4 | 16x16 pixels |
+| 5 | 32x32 pixels |
+| 6 | 64x64 pixels |
+| 7 | 128x128 pixels |
 
-| Resolution | Tile size | Tile map | Memory Region | Color mode | Annotation | implemented |
-| --- | --- | --- | --- | --- | --- | --- |
-| 320x240 | 2x2 | 160x120 | $0400-$4EFF (19.200 Bytes) | 64FB | | no |
-| 320x240 | 4x4 | 80x60 | $0400-$16BF (4.800 Bytes) | 64FB | | no |
-| 320x240 | 8x8 | 40x30 | $0400-$08CF (1.200 Bytes) | 64FB | Default | yes |
-| 320x240 | 16x16 | 20x15 | $0400-$052B (300 Bytes) | 64FB | | no |
-| 640x480 | 4x4 | 160x120 | $0400-$4EFF (19.200 Bytes) | 64FB | | no |
-| 640x480 | 8x8 | 80x60 | $0400-$16BF (4.800 Bytes) | 64FB | | no |
-| 640x480 | 16x16 | 40x30 | $0400-$08CF (1.200 Bytes) | 64FB | | no |
-| 640x480 | 32x32 | 20x15 | $0400-$052B (300 Bytes) | 64FB | | no |
+# Tilemap
 
-The default mode is used in terminal mode.
+A tilemap defines which tile should be display where on the screen. The tilemap start in memory is defined in Register $022D (Word). Width and height are stored in registers $022B and $022C. Each entry of the tilemap is a byte. This limits the possible length of the tileset to 256 tiles.
 
-# Screen Memory
+# Tileset
 
-Screen memory always starts at $0400. If in Text Mode then the character in the upper left corner is at $0400. 1 Byte represents one tile.
+A tileset defines all the possible tiles used in the tilemap. The tileset start in memory is defined in Register $022F (Word). The length of the tileset (how many entries) is stored in Register $0231 and is therefore limited to a maximum of 256 entries.
